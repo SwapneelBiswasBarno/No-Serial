@@ -296,84 +296,11 @@
     </section>
 
     <!-- ==================== VIEW 2: TICKET COUNTER ==================== -->
-    <section id="viewCounter" class="hidden fade-in">
-
-      <!-- Ticket Counter Staff Access Gate -->
-      <div id="counterAccessGate" class="max-w-lg mx-auto bg-white rounded-2xl shadow-sm border border-teal-100 p-6">
-        <div class="flex items-center justify-between mb-3">
-          <span class="text-xs font-bold uppercase tracking-wider text-tealbrand">Ticket Counter Access (Demo)</span>
-          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-softtint text-tealbrand">Staff Login</span>
-        </div>
-        <h2 class="text-xl font-bold text-navy mb-1">Enter Hospital Name & Staff ID</h2>
-        <p class="text-sm text-slate-600 mb-5">Sign in to open the 10-second ticket counter desk for normal-phone patients.</p>
-
-        <form id="counterLoginForm" class="space-y-4">
-          <div>
-            <label for="cntInputHospital" class="block text-xs font-semibold text-slate-700 mb-1">Hospital / Clinic Name</label>
-            <input
-              id="cntInputHospital"
-              type="text"
-              placeholder="e.g., Dhaka Medical College Hospital"
-              value="Dhaka Medical College Hospital"
-              required
-              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
-            />
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label for="cntInputStaffId" class="block text-xs font-semibold text-slate-700 mb-1">Staff ID</label>
-              <input
-                id="cntInputStaffId"
-                type="text"
-                placeholder="e.g., CNT-102"
-                value="CNT-102"
-                required
-                class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
-              />
-            </div>
-            <div>
-              <label for="cntInputPassword" class="block text-xs font-semibold text-slate-700 mb-1">Password</label>
-              <div class="relative">
-                <input
-                  id="cntInputPassword"
-                  type="password"
-                  placeholder="Enter password"
-                  value="demo1234"
-                  required
-                  class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 pr-14 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
-                />
-                <button
-                  id="toggleCntPassBtn"
-                  type="button"
-                  class="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-tealbrand hover:text-navy px-1.5 py-0.5"
-                >
-                  Show
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <p class="text-[11px] text-slate-500">Static Round 1 demo: any Hospital Name, Staff ID, and password unlocks the counter.</p>
-
-          <button
-            type="submit"
-            class="w-full py-3 rounded-xl bg-tealbrand hover:bg-mintbrand text-white font-bold text-sm shadow-sm transition"
-          >
-            Access Ticket Counter →
-          </button>
-        </form>
-      </div>
-
-      <!-- Unlocked Ticket Counter Content -->
-      <div id="counterConsoleContent" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-5">
+    <section id="viewCounter" class="hidden fade-in grid grid-cols-1 lg:grid-cols-12 gap-5">
       <div class="lg:col-span-5 bg-white rounded-2xl shadow-sm border border-teal-100 p-5">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-          <span id="cntHospitalHeader" class="text-xs font-bold uppercase tracking-wider text-tealbrand">Dhaka Medical College Hospital</span>
-          <div class="flex items-center gap-2">
-            <span id="cntStaffBadge" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-softtint text-navy border border-teal-200">ID: CNT-102</span>
-            <button id="cntSwitchBtn" type="button" class="text-[11px] underline text-slate-500 hover:text-navy transition">Switch</button>
-          </div>
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-tealbrand">Hospital Ticket Counter Desk</span>
+          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">Normal Phone · Bangla SMS</span>
         </div>
         <h2 class="text-xl font-bold text-navy mb-1">Fast 10-Second Counter Check-In</h2>
         <p class="text-sm text-slate-600 mb-4">For patients with normal button phones. Staff types the mobile number once — patient receives automatic Bangla SMS alerts.</p>
@@ -454,102 +381,18 @@
           </table>
         </div>
       </div>
-      </div>
     </section>
 
     <!-- ==================== VIEW 3: DOCTOR CONSOLE ==================== -->
-    <section id="viewDoctor" class="hidden fade-in">
-
-      <!-- Doctor Access / Info Entry Gate -->
-      <div id="doctorAccessGate" class="max-w-lg mx-auto bg-white rounded-2xl shadow-sm border border-teal-100 p-6">
-        <div class="flex items-center justify-between mb-3">
-          <span class="text-xs font-bold uppercase tracking-wider text-tealbrand">Doctor Verification (Demo)</span>
-          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-softtint text-tealbrand">Step 1 of 1</span>
-        </div>
-        <h2 class="text-xl font-bold text-navy mb-1">Enter Doctor Information to Access Console</h2>
-        <p class="text-sm text-slate-600 mb-5">Provide your name, ID, and assigned room to open your live OPD serial screen.</p>
-
-        <form id="doctorLoginForm" class="space-y-4">
-          <div>
-            <label for="docInputName" class="block text-xs font-semibold text-slate-700 mb-1">Doctor Full Name</label>
-            <input
-              id="docInputName"
-              type="text"
-              placeholder="e.g., Dr. Tasnim Rahman"
-              value="Dr. Tasnim Rahman"
-              required
-              class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
-            />
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label for="docInputId" class="block text-xs font-semibold text-slate-700 mb-1">Staff ID</label>
-              <input
-                id="docInputId"
-                type="text"
-                placeholder="e.g., DOC-2041"
-                value="DOC-2041"
-                required
-                class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
-              />
-            </div>
-            <div>
-              <label for="docInputPassword" class="block text-xs font-semibold text-slate-700 mb-1">Password</label>
-              <div class="relative">
-                <input
-                  id="docInputPassword"
-                  type="password"
-                  placeholder="Enter password"
-                  value="demo1234"
-                  required
-                  class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 pr-14 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
-                />
-                <button
-                  id="toggleDocPassBtn"
-                  type="button"
-                  class="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs font-semibold text-tealbrand hover:text-navy px-1.5 py-0.5"
-                >
-                  Show
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <label for="docInputDept" class="block text-xs font-semibold text-slate-700 mb-1">Department & Room</label>
-            <select id="docInputDept" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-tealbrand">
-              <option value="Room 204 · Medicine OPD">Medicine OPD (Room 204)</option>
-              <option value="Room 302 · Cardiology">Cardiology (Room 302)</option>
-              <option value="Room 108 · Pediatrics">Pediatrics (Room 108)</option>
-              <option value="Room 215 · Orthopedics">Orthopedics (Room 215)</option>
-            </select>
-            <p class="text-[11px] text-slate-500 mt-1">Static Round 1 demo: any Staff ID and password unlocks the console.</p>
-          </div>
-
-          <button
-            type="submit"
-            class="w-full py-3 rounded-xl bg-tealbrand hover:bg-mintbrand text-white font-bold text-sm shadow-sm transition"
-          >
-            Access Doctor Console →
-          </button>
-        </form>
-      </div>
-
-      <!-- Unlocked Doctor Console Content -->
-      <div id="doctorConsoleContent" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-5">
+    <section id="viewDoctor" class="hidden fade-in grid grid-cols-1 lg:grid-cols-12 gap-5">
 
       <!-- Left: Currently Serving + Action Controls -->
       <div class="lg:col-span-5 space-y-4">
         <div class="bg-navy text-white rounded-2xl p-6 shadow-md">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span id="docRoomHeader" class="text-xs font-semibold uppercase tracking-wider text-teal-300">Room 204 · Medicine OPD</span>
-            <div class="flex items-center gap-2">
-              <span id="docNameBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-400/20 text-emerald-200 border border-emerald-400/30">Dr. Tasnim Rahman</span>
-              <button id="docSwitchBtn" type="button" class="text-[11px] underline text-slate-300 hover:text-white transition">Switch</button>
-            </div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold uppercase tracking-wider text-teal-300">Room 204 · Medicine OPD</span>
+            <span class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-400/20 text-emerald-200 border border-emerald-400/30">Dr. Tasnim Rahman</span>
           </div>
-          <div id="docIdSubline" class="text-[11px] text-slate-400 mb-1">ID: BMDC-48219</div>
 
           <div class="mt-3">
             <div class="text-xs text-slate-300">Currently Consulting</div>
@@ -557,7 +400,7 @@
               <span id="docCurrentToken" class="text-5xl font-extrabold text-white">M-11</span>
               <span id="docCurrentBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-teal-400/20 text-teal-200">REGULAR</span>
             </div>
-            <p id="docCurrentPatient" class="text-sm text-slate-200 mt-1.5">Kamrul Hasan · Smartphone (Web) · Jor & Kashi</p>
+            <p id="docCurrentPatient" class="text-sm text-slate-200 mt-1.5">Kamrul Hasan · Smartphone (Web) · জ্বর ও কাশি</p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-5">
@@ -606,7 +449,6 @@
         </div>
 
         <div id="docQueueList" class="space-y-2.5"></div>
-      </div>
       </div>
     </section>
 
@@ -668,13 +510,6 @@
       const state = {
         hospital: 'Dhaka Medical College Hospital (Public OPD)',
         avgConsultMin: 6,
-        counterLoggedIn: false,
-        counterHospital: 'Dhaka Medical College Hospital',
-        counterStaffId: '',
-        doctorLoggedIn: false,
-        doctorName: '',
-        doctorId: '',
-        doctorRoom: 'Room 204 · Medicine OPD',
         regularStreak: 2,
         smsSentCount: 2,
         nextTokenNum: 17,
@@ -687,7 +522,7 @@
           dept: 'Medicine OPD · Room 204',
           channel: 'Website (QR)',
           priority: 'REGULAR',
-          symptom: 'Jor & Kashi',
+          symptom: 'জ্বর ও কাশি',
           snoozeCount: 0
         },
         queue: [
@@ -801,14 +636,6 @@
         }
         el('nowServingInline').textContent = state.currentConsulting ? state.currentConsulting.token : '—';
 
-        // Counter Access Gate & Header
-        el('counterAccessGate').classList.toggle('hidden', state.counterLoggedIn);
-        el('counterConsoleContent').classList.toggle('hidden', !state.counterLoggedIn);
-        if (state.counterLoggedIn) {
-          el('cntHospitalHeader').textContent = state.counterHospital;
-          el('cntStaffBadge').textContent = 'ID: ' + state.counterStaffId;
-        }
-
         // Counter Table
         el('counterQueueCount').textContent = ordered.length + ' Waiting';
         const tbody = el('counterTableBody');
@@ -829,14 +656,7 @@
           });
         }
 
-        // Doctor Console Gate & Header
-        el('doctorAccessGate').classList.toggle('hidden', state.doctorLoggedIn);
-        el('doctorConsoleContent').classList.toggle('hidden', !state.doctorLoggedIn);
-        if (state.doctorLoggedIn) {
-          el('docRoomHeader').textContent = state.doctorRoom;
-          el('docNameBadge').textContent = state.doctorName;
-          el('docIdSubline').textContent = 'ID: ' + state.doctorId;
-        }
+        // Doctor Console
         if (state.currentConsulting) {
           el('docCurrentToken').textContent = state.currentConsulting.token;
           el('docCurrentBadge').textContent = state.currentConsulting.priority;
@@ -1022,8 +842,7 @@
           return;
         }
         const tok = state.currentConsulting.token;
-        const roomLabel = state.doctorRoom ? state.doctorRoom.split('·')[0].trim() : 'Room 204';
-        const msg = 'সিরিয়াল নম্বর ' + tok + ', অনুগ্রহ করে ' + roomLabel + ' এ আসুন।';
+        const msg = 'সিরিয়াল নম্বর ' + tok + ', অনুগ্রহ করে রুম ২০৪ এ আসুন।';
         showToast('Loudspeaker Preview: "' + msg + '"');
         try {
           if ('speechSynthesis' in window) {
@@ -1033,68 +852,6 @@
             window.speechSynthesis.speak(utter);
           }
         } catch (err) { /* ignore sandbox TTS blocks */ }
-      });
-
-      // Ticket Counter Login Gate & Switch Staff
-      el('toggleCntPassBtn').addEventListener('click', () => {
-        const inp = el('cntInputPassword');
-        const isPass = inp.type === 'password';
-        inp.type = isPass ? 'text' : 'password';
-        el('toggleCntPassBtn').textContent = isPass ? 'Hide' : 'Show';
-      });
-
-      el('counterLoginForm').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const cHosp = el('cntInputHospital').value.trim();
-        const cId = el('cntInputStaffId').value.trim();
-        const cPass = el('cntInputPassword').value.trim();
-        if (!cHosp || !cId || !cPass) {
-          showToast('Please enter Hospital Name, Staff ID, and Password.');
-          return;
-        }
-        state.counterHospital = cHosp;
-        state.counterStaffId = cId;
-        state.counterLoggedIn = true;
-        renderAll();
-        showToast('Ticket Counter unlocked for ' + cHosp + ' (Staff: ' + cId + ').');
-      });
-
-      el('cntSwitchBtn').addEventListener('click', () => {
-        state.counterLoggedIn = false;
-        renderAll();
-        showToast('Switched back to Ticket Counter Sign-In.');
-      });
-
-      // Doctor Login Gate & Switch Doctor
-      el('toggleDocPassBtn').addEventListener('click', () => {
-        const inp = el('docInputPassword');
-        const isPass = inp.type === 'password';
-        inp.type = isPass ? 'text' : 'password';
-        el('toggleDocPassBtn').textContent = isPass ? 'Hide' : 'Show';
-      });
-
-      el('doctorLoginForm').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const dName = el('docInputName').value.trim();
-        const dId = el('docInputId').value.trim();
-        const dPass = el('docInputPassword').value.trim();
-        const dRoom = el('docInputDept').value;
-        if (!dName || !dId || !dPass) {
-          showToast('Please enter Doctor Name, Staff ID, and Password.');
-          return;
-        }
-        state.doctorName = dName;
-        state.doctorId = dId;
-        state.doctorRoom = dRoom;
-        state.doctorLoggedIn = true;
-        renderAll();
-        showToast('Welcome, ' + dName + '! Console unlocked for ' + dRoom + '.');
-      });
-
-      el('docSwitchBtn').addEventListener('click', () => {
-        state.doctorLoggedIn = false;
-        renderAll();
-        showToast('Switched back to Doctor Sign-In.');
       });
 
       // QR Poster Modal
@@ -1109,4 +866,3 @@
   </script>
 </body>
 </html>
-
