@@ -2,8 +2,6 @@
 
 **Smart hospital wait times and easy doctor serials for everyone in Bangladesh — using simple Bangla SMS and optional web check-in, with zero new hospital hardware.**
 
-- **Event:** Aethermind 2026 — National Innovation Challenge (BUCC)
-- **Team Name:** Team No Serial
 - **Team Code:** AM26-0387
 - **Institution:** BRAC University
 - **Track:** Medical & Healthcare
@@ -24,9 +22,6 @@ Primary Contact: `swapneel.biswas.barno@g.bracu.ac.bd`
 
 ---
 
-## Round 1 Compliance Notice (Aethermind 2026 Section 5.3)
-
-This repository was created on or after **November 25, 2026**. In strict compliance with **Aethermind 2026 Rulebook Section 5.3**, prior to **December 11, 2026 at 12:00 PM**, this repository contains **ONLY the static frontend UI mockup (`index.html`) using in-browser dummy data** and documentation.
 
 **Zero backend logic, database schemas, API integrations, or AI/ML model implementations** are included in this Round 1 submission. All backend, database, SMS gateway, and ML components will be built and committed during the official **December 11 – December 20, 2026** 10-day remote build phase.
 
@@ -42,7 +37,7 @@ Open `index.html` in any browser (or via the live deployed link) to preview all 
 
 ---
 
-## Planned 10-Day Build Architecture (Dec 11 – Dec 20, 2026)
+## Planned 10-Day Build Architecture
 
 - **Database:** PostgreSQL / Supabase (`departments`, `tokens`, `notification_logs`)
 - **Backend & Queue Engine:** 3:1 Weighted Priority, Smart Snooze (+3 spots, max 2×), outlier-clamped live wait smoothing
@@ -51,9 +46,7 @@ Open `index.html` in any browser (or via the live deployed link) to preview all 
 
 ---
 
-## AI & Third-Party Tools Disclosure (Aethermind 2026 Section 7.2)
-
-In accordance with Section 7.2 of the Aethermind 2026 Official Rulebook, we disclose all AI tools, external libraries, and open-source resources used for Round 1:
+## AI & Third-Party Tools Disclosure 
 
 - **Google Gemini:** Used for brainstorming, pitch deck structuring, and assisting with the Round 1 static HTML/CSS/JS UI mockup (`index.html`).
 - **Tailwind CSS (v3.4.17 via CDN):** Utility-first CSS styling for the static UI mockup.
@@ -61,12 +54,6 @@ In accordance with Section 7.2 of the Aethermind 2026 Official Rulebook, we disc
 - **AI-Generated Visuals:** Two editorial illustrations used inside our Round 1 Pitch Deck slides were generated using AI image generation.
 
 ---
-
-## Submission Links (Fill In Before Submitting)
-
-- **Live Deployed Frontend Mockup:** `<paste your GitHub Pages or Vercel link here>`
-- **Round 1 Pitch Deck (PDF on Google Drive):** `<paste your Google Drive PDF link here>`
-- **3-Minute YouTube Video Pitch:** `<paste your YouTube link here>`
 
 ---
 
