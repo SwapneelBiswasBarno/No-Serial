@@ -55,10 +55,10 @@
           <div class="flex items-center gap-2 flex-wrap">
             <h1 class="text-base sm:text-lg font-bold tracking-tight leading-tight">Cholo Daktar Dekhai</h1>
             <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-teal-500/20 text-teal-200 border border-teal-400/30">
-              MockUp Version
+              Round 1 Static UI Mockup
             </span>
           </div>
-          <p class="text-xs text-slate-300">Team No Serial · BRAC University</p>
+          <p class="text-xs text-slate-300">Team No Serial (AM26-0387) · BRAC University · SDG 3.8</p>
         </div>
       </div>
 
@@ -77,7 +77,7 @@
           type="button"
           class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-tealbrand hover:bg-mintbrand transition text-white shrink-0"
         >
-          QR
+          Wall QR Poster
         </button>
       </div>
     </div>
@@ -88,7 +88,7 @@
     <div class="max-w-6xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-700">
       <div class="flex items-center gap-2">
         <span class="w-2 h-2 rounded-full bg-emerald-500 pulse-dot inline-block"></span>
-         <span><strong>Interactive Demo Mode:</strong> All 3 views share live in-browser dummy state (no backend/AI code before Dec 11).</span>
+        <span><strong>Interactive Demo Mode:</strong> All 3 views share live in-browser dummy state (no backend/AI code before Dec 11).</span>
       </div>
       <div class="flex items-center gap-3 font-medium text-tealbrand">
         <span id="statWaiting">Waiting: 5</span>
@@ -96,7 +96,6 @@
         <span id="statAvgWait">Avg Consult: 6 min</span>
         <span>·</span>
         <span id="statSmsSent">Bangla SMS Sent: 2</span>
-        <span id="statAvgWait">Avg Consult: 6 min</span>      
       </div>
     </div>
   </div>
@@ -113,7 +112,7 @@
       >
         <div>
           <div class="text-sm font-bold">1. Patient Website (QR / Web)</div>
-          <div class="text-xs opacity-85">Check in online, see live wait</div>
+          <div class="text-xs opacity-85">Check in online, see live wait & Bangla SMS</div>
         </div>
         <span class="text-lg font-bold">→</span>
       </button>
@@ -126,7 +125,7 @@
         class="tab-inactive rounded-xl px-4 py-3 text-left transition flex items-center justify-between"
       >
         <div>
-          <div class="text-sm font-bold">2. Ticket Counter</div>
+          <div class="text-sm font-bold">2. Ticket Counter (Normal Phone)</div>
           <div class="text-xs opacity-80">Type mobile number & send Bangla SMS</div>
         </div>
         <span class="text-lg font-bold">→</span>
@@ -141,7 +140,7 @@
       >
         <div>
           <div class="text-sm font-bold">3. Doctor Screen (Room 204)</div>
-          <div class="text-xs opacity-80">Only doctor can access</div>
+          <div class="text-xs opacity-80">Call Next, 3:1 Priority & Smart Snooze</div>
         </div>
         <span class="text-lg font-bold">→</span>
       </button>
@@ -181,7 +180,7 @@
               id="ptPhone"
               type="tel"
               placeholder="017XXXXXXXX"
-      
+              value="01712345678"
               required
               class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
             />
@@ -192,14 +191,14 @@
             <input
               id="ptSymptom"
               type="text"
-              placeholder="e.g., জ্বর ও কাশি, বুক ব্যথা,শিশুর জ্বর..."
+              placeholder="e.g., jor ar kashi, buk byatha, shishu jor..."
               class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-tealbrand"
             />
             <div class="flex flex-wrap gap-1.5 mt-2">
-              <button type="button" data-symptom="জ্বর ও কাশি (Fever & cough)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">জ্বর ও কাশি</button>
-              <button type="button" data-symptom="বুক ব্যথা (Chest pain)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">বুক ব্যথা</button>
-              <button type="button" data-symptom="শিশুর জ্বর (Child fever)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">শিশুর জ্বর</button>
-              <button type="button" data-symptom="হাত-পা ব্যথা(Joint pain)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">হাত-পা ব্যথা</button>
+              <button type="button" data-symptom="Jor ar kashi (Fever & cough)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">Jor & Kashi</button>
+              <button type="button" data-symptom="Buk byatha (Chest pain)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">Buk Byatha</button>
+              <button type="button" data-symptom="Shishu jor (Child fever)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">Shishu Jor</button>
+              <button type="button" data-symptom="Hath-pa byatha (Joint pain)" class="symptom-chip text-xs px-2.5 py-1 rounded-full bg-softtint text-tealbrand hover:bg-teal-100 transition">Hath-Pa Byatha</button>
             </div>
           </div>
 
@@ -264,6 +263,9 @@
 
           <div class="mt-4 pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
             <span>You can wait comfortably outside until 15 min before your turn.</span>
+            <button id="simulateAdvanceBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white font-semibold transition">
+              Simulate 1 Turn Passing
+            </button>
           </div>
         </div>
 
@@ -398,7 +400,7 @@
               <span id="docCurrentToken" class="text-5xl font-extrabold text-white">M-11</span>
               <span id="docCurrentBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-teal-400/20 text-teal-200">REGULAR</span>
             </div>
-            <p id="docCurrentPatient" class="text-sm text-slate-200 mt-1.5">Kamrul Hasan · Smartphone (Web) · জ্বর ও কাশি</p>
+            <p id="docCurrentPatient" class="text-sm text-slate-200 mt-1.5">Kamrul Hasan · Smartphone (Web) · Jor & Kashi</p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-5">
@@ -520,7 +522,7 @@
           dept: 'Medicine OPD · Room 204',
           channel: 'Website (QR)',
           priority: 'REGULAR',
-          symptom: 'জ্বর ও কাশি',
+          symptom: 'Jor & Kashi',
           snoozeCount: 0
         },
         queue: [
